@@ -1,0 +1,12 @@
+[
+  {
+    "id": "APT1001",
+    "patientName": "Ravi Kumar",
+    "phone": "9876543210",
+    "doctorId": "anjali",
+    "doctor": "Dr. Anjali Rao",
+    "specialty": "Cardiology",
+    "slot": "15 Dec, 10:00 AM",
+    "createdAt": "2026-12-14T16:22:07.135Z"
+  }
+]

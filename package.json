@@ -1,0 +1,7 @@
+{
+  "name":"doctor-appointment-booking",
+  "version":"1.0.0",
+  "description":"Doctor appointment booking with validation and conflict handling",
+  "main":"server.js",
+  "scripts":{"start":"node server.js"}
+}
